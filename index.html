@@ -36,13 +36,8 @@ nav{display:flex;gap:24px}nav a{display:flex;align-items:center;min-height:44px;
 .big{font-size:19px;margin-top:18px;max-width:36em}
 .feat{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 32px;margin-top:36px}.feat p{margin-top:6px}
 .phone{width:min(100%,330px);margin:auto;background:#16191b;border-radius:48px;padding:11px;box-shadow:0 0 0 2px #59636a,18px 24px 0 #b9c3da}
-.scr{background:#f5f5f3;color:#1f2427;border-radius:38px;overflow:hidden;font-size:14px;line-height:1.35}
-.top{background:#2e3438;color:#fff;padding:14px 18px 18px}.isl{width:88px;height:24px;border-radius:12px;background:#000;margin:0 auto 18px}
-.top b{display:block;font-size:23px;line-height:1.1}.top div+b+span{display:block;margin:12px 0 6px;color:#d9dedf}
-.ch{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.ch i{font-style:normal;font-weight:700;text-align:center;border-radius:9px;background:#475056;padding:9px 0 7px}.ch .on{background:#cdeae7;color:#2e3438}
-.list{padding:16px 16px 20px}.list>b{font-size:18px}
-.dish{display:grid;grid-template-columns:58px 1fr auto;gap:11px;align-items:center;padding:10px 0;border-bottom:1px solid #dcdfdb;font-weight:700;line-height:1.2}.dish svg{border-radius:13px;display:block}.dish span{background:#cdeae7;border-radius:8px;padding:6px 8px 4px;font-size:13px;white-space:nowrap}
-.miss{padding:12px 0 0;font-weight:700}.miss small{display:block;font-size:13px;font-weight:400;color:#586166}
+.scr{border-radius:38px;overflow:hidden}.scr img{display:block;width:100%;height:auto}.isl{width:88px;height:24px;border-radius:12px;background:#000;margin:0 auto;position:relative;top:10px;margin-bottom:12px}
+.flip{margin-top:clamp(64px,8vw,112px)}.flip.two{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
 .cap{text-align:center;font-size:14px;margin-top:42px}
 .how{background:var(--deep);color:#fff}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px);margin-top:44px}.three p{margin-top:10px;color:#d5dbe8}
@@ -53,7 +48,7 @@ dt{font-weight:750;font-size:20px;line-height:1.3}dd{margin:6px 0 28px;max-width
 .con .big{margin-bottom:0}address{font-style:normal;font-size:19px}address b{display:block}
 .mail{display:inline-flex;align-items:center;min-height:44px;font-weight:750;overflow-wrap:anywhere}
 footer{border-top:6px solid var(--gold);background:var(--deep);color:#fff;padding:26px max(5vw,20px)}footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:center;font-size:15px}footer a{display:inline-flex;align-items:center;min-height:44px}
-@media(max-width:820px){.lead,.two,.faq,.con .in{grid-template-columns:minmax(0,1fr)}.hero{padding-bottom:max(160px,26vw)}.lead{padding-top:12px}}
+@media(max-width:820px){.flip>div:first-child{order:2}.lead,.two,.flip.two,.faq,.con .in{grid-template-columns:minmax(0,1fr)}.hero{padding-bottom:max(160px,26vw)}.lead{padding-top:12px}}
 @media(max-width:640px){header{padding-block:10px 4px}nav{gap:22px}.lead p{font-size:18px}.three{grid-template-columns:minmax(0,1fr);gap:44px}.three svg{margin-bottom:14px}}
 @media(max-width:480px){.feat{grid-template-columns:minmax(0,1fr);gap:22px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -86,20 +81,23 @@ footer{border-top:6px solid var(--gold);background:var(--deep);color:#fff;paddin
 <ul class="feat">
 <li><h3>Cook with what you have</h3><p>See meals you have every ingredient for, in 15, 20 or 30 minutes.</p></li>
 <li><h3>Feed two or feed six</h3><p>Set how many people are eating and the amounts adjust.</p></li>
+<li><h3>Use food before it’s wasted</h3><p>Food with a use-by date moves up the list, along with meals that use it.</p></li>
 <li><h3>Shop for what’s missing</h3><p>Turn missing ingredients into a grocery list. What you buy goes into the pantry.</p></li>
+<li><h3>Add food quickly</h3><p>Point the camera at a barcode, or take photos of your fridge and shelves and check what the app found.</p></li>
 <li><h3>Share one pantry</h3><p>Everyone at home sees the same food and the same list.</p></li>
-<li><h3>Add food quickly</h3><p>Scan a barcode, or take a photo of the fridge and confirm what the app found.</p></li>
-<li><h3>Bring your own recipes</h3><p>Paste a link to import a recipe, then add a photo of how yours turned out.</p></li>
 </ul></div>
-<div><div class="phone" role="img" aria-label="Preview of the Shelf to Supper app showing three meals ready in 20 minutes or less"><div class="scr" aria-hidden="true">
-<div class="top"><div class="isl"></div><b>What can we cook now?</b><span>Time I have</span><div class="ch"><i>15 min</i><i class="on">20 min</i><i>30 min</i><i>Any</i></div></div>
-<div class="list"><b>3 meals in 20 minutes or less</b>
-<div class="dish"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M0 0h100v100H0z" fill="#d9e4dc"/><circle cx="50" cy="50" r="36" fill="#fff"/><circle cx="50" cy="50" r="30" fill="#f1f2f0"/><g stroke="#b9792c" stroke-width="1.2" stroke-linejoin="round" fill="#eab95f"><path d="M48 47L25 41A25 25 0 0 1 45 24z"/><path d="M53 47L55 24A25 25 0 0 1 75 42z"/><path d="M52 53L75 58A25 25 0 0 1 54 76z"/><path d="M47 53L46 76A25 25 0 0 1 26 59z"/></g><g fill="#b9792c"><circle cx="39" cy="34" r="2"/><circle cx="64" cy="35" r="2.4"/><circle cx="62" cy="64" r="2"/><circle cx="38" cy="65" r="2.4"/></g><g fill="none" stroke="#3f7d3a" stroke-width="2.4" stroke-linecap="round"><path d="M47 45L29 40M54 45L56 28M54 55L71 59M46 55L45 72"/></g></svg>Spinach cheddar quesadillas<span>12 min</span></div>
-<div class="dish"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M0 0h100v100H0z" fill="#cfdde4"/><circle cx="50" cy="50" r="36" fill="#fff"/><circle cx="50" cy="50" r="30" fill="#f1f2f0"/><g><circle cx="30" cy="37" r="4" fill="#4a2630"/><circle cx="37" cy="33" r="5" fill="#f7cf4b"/><circle cx="45" cy="33" r="4" fill="#4a2630"/><circle cx="51" cy="36" r="4" fill="#4f8f42"/><path d="M24 45A17 15 0 0 1 58 45z" fill="#e6b65a"/></g><g><circle cx="48" cy="50" r="4" fill="#4f8f42"/><circle cx="55" cy="46" r="5" fill="#f7cf4b"/><circle cx="63" cy="46" r="4" fill="#4a2630"/><circle cx="69" cy="50" r="4" fill="#f7cf4b"/><path d="M42 58A17 15 0 0 1 76 58z" fill="#e6b65a"/></g><g><circle cx="33" cy="63" r="4" fill="#4a2630"/><circle cx="40" cy="59" r="5" fill="#f7cf4b"/><circle cx="48" cy="60" r="4" fill="#4f8f42"/><path d="M27 71A16 14 0 0 1 59 71z" fill="#efc673"/></g></svg>Black bean and egg tacos<span>15 min</span></div>
-<div class="dish"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M0 0h100v100H0z" fill="#e6d6cb"/><circle cx="50" cy="50" r="36" fill="#fff"/><circle cx="50" cy="50" r="30" fill="#f1f2f0"/><circle cx="50" cy="50" r="25" fill="#e9b94f"/><g fill="none" stroke="#fbdf8f" stroke-width="2.6" stroke-linecap="round"><path d="M29 50a21 21 0 0 1 40-9M71 53a21 21 0 0 1-39 9M35 49a15 15 0 0 1 29-3M65 53a15 15 0 0 1-29 3M41 49a9 9 0 0 1 17-1M59 52a9 9 0 0 1-17 1M47 50a3 3 0 0 1 6 0"/></g><g fill="#3f7d3a"><path d="M40 40l5-2-2 5zM60 58l5-1-3 4zM56 38l4 1-4 3zM42 62l4 1-4 3z"/></g><g fill="#fffdf4"><path d="M48 44h5v2h-5zM54 52h5v2h-5zM43 54h4v2h-4z"/></g></svg>Garlic parmesan spaghetti<span>18 min</span></div>
-<div class="miss">Chickpea curry<small>Needs 1 can coconut milk</small></div></div></div></div>
-<p class="cap">Design preview with sample recipes. The finished app may look different.</p></div>
-</div></section>
+<div><div class="phone"><div class="scr" style="background:#2e3438"><div class="isl"></div><img src="img/app-meals.png" alt="Shelf to Supper’s main screen, showing three meals ready in 20 minutes or less and food to use soon" width="780" height="1480"></div></div></div></div>
+<div class="in two flip"><div><div class="phone"><div class="scr" style="background:#f5f5f3"><div class="isl"></div><img src="img/app-timer.png" alt="Shelf to Supper’s cooking screen, showing step 2 of a quesadilla recipe with a timer running" width="780" height="1480"></div></div></div><div>
+<h2>Then it helps you cook</h2>
+<p class="big">Pick a meal, tap Start cooking, and prop your phone on the counter.</p>
+<ul class="feat">
+<li><h3>Follow one step at a time</h3><p>Each step fills the screen in large type, with the ingredients a tap away.</p></li>
+<li><h3>Time it as you go</h3><p>The app spots times in a recipe and offers a timer. Change it, add a minute or run it again.</p></li>
+<li><h3>Fix amounts on the spot</h3><p>Out of soy sauce? Correct what you have from the recipe, and your pantry updates too.</p></li>
+<li><h3>Bring your own recipes</h3><p>Paste a link or a recipe someone sent you, then search them all by name or ingredient.</p></li>
+</ul></div></div>
+<p class="cap">Screens from our test version, with sample food and recipes. The finished app may look different.</p>
+</section>
 
 <section class="band how"><div class="in"><h2>How we build</h2><div class="three">
 <div><svg viewBox="0 0 240 130" preserveAspectRatio="xMinYMid meet" aria-hidden="true"><path d="M4 112h232v10H4z" fill="#e0a02c"/><path d="M20 40h50v72H20z" fill="#e6eaf2"/><path d="M52 40h18v72H52z" fill="#b9c3da"/><path d="M16 28h58v14H16z" fill="#be081f"/><path d="M20 66h50v26H20z" fill="#fff"/><path d="M90 56h46v56H90z" fill="#cf2f45"/><path d="M118 56h18v56h-18z" fill="#9c1427"/><path d="M90 72h46v22H90z" fill="#fff"/><ellipse cx="113" cy="56" rx="23" ry="5" fill="#e6eaf2"/><path d="M160 112V52c0-8 8-10 8-22h20c0 12 8 14 8 22v60z" fill="#9fadcc"/><path d="M182 30h6c0 12 8 14 8 22v60h-14z" fill="#7485ad"/><path d="M166 20h24v12h-24z" fill="#fff"/></svg>
