@@ -1,0 +1,1 @@
+{"name": "Shelf to Supper Test", "short_name": "Supper Test", "start_url": "/shelf-test/", "scope": "/shelf-test/", "display": "standalone", "background_color": "#f5f5f3", "icons": [{"src": "/shelf-test/icon.png", "sizes": "1024x1024", "type": "image/png"}]}
