@@ -28,7 +28,26 @@
     <link rel="apple-touch-icon" href="/shelf-test/icon.png" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Supper Test" />
-    <script>navigator.serviceWorker?.register('/shelf-test/sw.js', { updateViaCache: 'none' }).catch(() => {});</script>
+    <script>
+      // Shows a new version as soon as it is downloaded. Pages where someone may be typing or choosing are left alone until later.
+      (() => {
+        const worker = navigator.serviceWorker;
+        if (!worker) return;
+        const opened = Date.now();
+        let ready = false, had = !!worker.controller;
+        const calm = () => /^\/(pantry|groceries|history|household|recipe\/[^/]+)?\/?$/.test(location.pathname.slice(11) || '/')
+          && !['INPUT', 'TEXTAREA'].includes(document.activeElement?.tagName) && !document.querySelector('[aria-modal="true"]');
+        const show = () => { if (ready && calm()) { ready = false; location.reload(); } };
+        worker.addEventListener('controllerchange', () => {
+          if (!had) { had = true; return; } // The very first visit already has the newest version.
+          ready = true;
+          if (Date.now() - opened < 15000 || document.hidden) show();
+        });
+        const check = () => worker.getRegistration().then((r) => r?.update()).catch(() => {});
+        document.addEventListener('visibilitychange', () => { show(); if (!document.hidden) check(); });
+        worker.register('/shelf-test/sw.js', { updateViaCache: 'none' }).catch(() => {});
+      })();
+    </script>
   </head>
 
   <body>
