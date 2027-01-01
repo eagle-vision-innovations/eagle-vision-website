@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.eaglevisioninnovations.shelftosupper.test",
+    "sha256_cert_fingerprints": ["FF:F6:C9:AC:17:4A:35:FD:A9:0D:A9:B7:CE:F0:0D:AE:7F:04:27:97:C4:F0:52:7C:73:F6:C3:D7:31:C2:93:7B"]
+  }
+}]

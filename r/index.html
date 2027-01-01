@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src https://fqgjblhaxxmtpkxpwhok.supabase.co; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>A recipe for you | Shelf to Supper</title>
+<meta name="description" content="Open it to see the ingredients and steps.">
+<meta property="og:title" content="A recipe for you">
+<meta property="og:description" content="Open it to see the ingredients and steps.">
+<meta property="og:site_name" content="Shelf to Supper">
+<meta property="og:image" content="https://eaglevisioninnovations.com/r/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="icon.png">
+<style>
+@font-face{font-family:Gabarito;src:url(gabarito.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:Figtree;src:url(figtree.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Figtree;src:url(figtree-bold.ttf);font-weight:700;font-display:swap}
+:root{color-scheme:light dark;--page:#f5f5f3;--card:#fff;--ink:#1f2427;--sub:#586166;--line:#dcdfdb;--teal:#187570;--light:#cdeae7;--on:#fff}
+@media(prefers-color-scheme:dark){:root{--page:#14181a;--card:#1f2528;--ink:#eef1f0;--sub:#a7b1b4;--line:#30383b;--teal:#6fcdc4;--light:#1c4441;--on:#0e2220}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.5 Figtree,system-ui,sans-serif;overflow-wrap:break-word}
+.in{max-width:640px;margin:auto;padding:16px 20px 40px}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}
+h1,h2,summary{font-family:Gabarito,system-ui,sans-serif;line-height:1.15;text-wrap:balance}
+h1{font-size:34px}h2{font-size:24px;margin:32px 0 6px}
+a{color:var(--teal)}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
+header{display:flex;align-items:center;gap:10px;font-weight:700;margin-bottom:16px}header img{width:34px;height:34px;border-radius:8px}
+.pic{display:block;width:100%;aspect-ratio:2.4;object-fit:cover;border-radius:18px;background:var(--line);margin-bottom:18px}.pic.photo{aspect-ratio:1.4}
+.about{color:var(--sub);margin-top:6px}.from{font-weight:700;margin-top:4px}
+.box{background:var(--light);border-radius:18px;padding:18px;margin-top:20px;display:grid;gap:12px}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;border:0;border-radius:14px;padding:8px 16px;background:var(--teal);color:var(--on);font:700 17px/1.2 Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.food{list-style:none}.food li{padding:12px 0;border-bottom:1px solid var(--line)}.food b{display:block}.food span{color:var(--sub)}
+.steps{list-style:none;counter-reset:n}.steps li{counter-increment:n;display:grid;grid-template-columns:28px 1fr;margin-top:14px}.steps li::before{content:counter(n);color:var(--teal);font-weight:700}
+.orig{display:inline-flex;align-items:center;min-height:44px}
+details{background:var(--card);border-radius:18px;margin-top:14px;padding:0 18px}summary{font-size:21px;padding:18px 0;cursor:pointer}details[open]{padding-bottom:18px}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:16px;color:var(--sub);font-size:15px}footer a{display:inline-flex;align-items:center;min-height:44px}
+</style>
+</head>
+<body>
+<div class="in">
+<header><img src="icon.png" alt="">Shelf to Supper</header>
+<main id="main" aria-live="polite"><p>Opening the recipe</p></main>
+<noscript><p>Turn on JavaScript in your browser to see this recipe.</p></noscript>
+<footer><p>Someone sent you this with Shelf to Supper.</p><a id="report" href="mailto:info@eaglevisioninnovations.com">Report a problem with this recipe</a></footer>
+</div>
+<script src="page.js" type="module"></script>
+</body>
+</html>
